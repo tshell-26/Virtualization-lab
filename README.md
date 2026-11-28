@@ -38,9 +38,9 @@ A Type-1 (bare-metal) hypervisor on dedicated hardware, hosting isolated Linux V
  Modem → pfSense Firewall → Router → Switch → Proxmox VE server
                                                    │
                      ┌─────────────────────────────┼─────────────────────────┐
-                     │                             │                          │
-               Ubuntu VM                      Kali / Parrot VM          Windows Server VM
-             (Wazuh SIEM)                    (security tooling)         (Active Directory)
+                     │                             │                         │
+               Ubuntu VM                        Kali VM              Windows Server VM
+             (Wazuh SIEM)                    (security tooling)      (Active Directory)
 
  Main Windows 11 workstation ──HTTPS :8006──> https://<PROXMOX_IP>:8006  (web management UI)
 ```
