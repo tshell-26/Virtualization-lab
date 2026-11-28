@@ -37,21 +37,35 @@ A Type-1 (bare-metal) hypervisor on dedicated hardware, hosting isolated Linux V
 ```text
  Modem → pfSense Firewall → Router → Switch → Proxmox VE server
                                                    │
-                     ┌─────────────────────────────┼─────────────────────────┐
-                     │                             │                         │
-               Ubuntu VM                        Kali VM              Windows Server VM
-                (OSINT)                   (security tooling)         (Active Directory)
+                                     VMs and containers
 
  Main Windows 11 workstation ──HTTPS :8006──> https://<PROXMOX_IP>:8006  (web management UI)
 ```
 
 ```mermaid
 flowchart LR
-    WS[Windows 11 Workstation] -->|HTTPS :8006| PVE[Proxmox VE Host]
-    PVE --> U[Ubuntu VM - OSINT]
-    PVE --> K[Kali VM]
-    PVE --> WSV[Windows Server VM - AD DS]
+    subgraph VB["VirtualBox VMs"]
+        RHEL[RHEL]
+        V[Kali]
+        T[TraceLabs OSINT VM]
+        U[Ubuntu]
+        CSI[CSI Linux]
+        WS[Windows Server 2022 - AD DS]
+    end
+    subgraph PVE["Proxmox VE"]
+        W11[Windows 11 Pro VM]
+        PK[Kali VM]
+        UC[Ubuntu 26.04 container(s)]
+    end
 ```
+
+### Workload placement
+
+| Hypervisor | Workload type | Systems |
+|---|---|---|
+| VirtualBox | VMs | RHEL, Kali, TraceLabs OSINT VM, Ubuntu, CSI Linux, Windows Server 2022 (AD DS) |
+| Proxmox VE | VMs | Windows 11 Pro, Kali |
+| Proxmox VE | Containers | Ubuntu 26.04 (one or more) |
 
 | Item | Lab value |
 |---|---|
