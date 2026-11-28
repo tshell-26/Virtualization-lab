@@ -96,8 +96,10 @@ echo "deb http://download.proxmox.com/debian/pve $(. /etc/os-release; echo $VERS
 apt update && apt -y dist-upgrade
 ```
 5. **Increase Storage** —  Within the Datacenter tab of the ProxMox VE, remove the local-lvm storage disk by entering the console and running the [Increase-storage.sh](Increase-Storage.sh) file.
+
+6. ***Hardware Protection** — Edit 2 files within ProxMox to protect the screen of the laptop running the server. Both of the files are [ProxMox-logind.conf](ProxMox-ligind.conf) located at /etc/systemd/login.conf, and the grub folder at /etc/default/grub  
    
-6. **Upload ISOs** — `Datacenter → <node> → local → ISO Images → Upload` (or download by URL) for each distro.
+7. **Upload ISOs** — `Datacenter → <node> → local → ISO Images → Upload` (or download by URL) for each distro.
 
 ---
 
