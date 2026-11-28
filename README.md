@@ -81,8 +81,9 @@ echo "deb http://download.proxmox.com/debian/pve $(. /etc/os-release; echo $VERS
   > /etc/apt/sources.list.d/pve-no-subscription.list
 apt update && apt -y dist-upgrade
 ```
-
-5. **Upload ISOs** — `Datacenter → <node> → local → ISO Images → Upload` (or download by URL) for each distro.
+5. **Increase Storage** —  Within the Datacenter tab of the ProxMox VE, remove the local-lvm storage disk by entering the console and running the Increase-storage.sh file.
+   
+6. **Upload ISOs** — `Datacenter → <node> → local → ISO Images → Upload` (or download by URL) for each distro.
 
 ---
 
