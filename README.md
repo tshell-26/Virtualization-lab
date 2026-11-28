@@ -3,7 +3,7 @@
 A Type-1 (bare-metal) hypervisor on dedicated hardware, hosting isolated Linux VMs and containers for security, OSINT, and networking practice — managed from my main workstation over the web UI, with snapshot-based recovery for safe testing.
 
 > **Status:** Stable / in progress
-> **Tools:** Proxmox VE, VirtualBox (Type-2, for comparison), Linux ISOs (Ubuntu, Kali, Parrot OS), Windows Server (for Active Directory)
+> **Tools:** Proxmox VE, VirtualBox (Type-2, for comparison), Linux ISOs (Ubuntu, Kali, TraceLabs OSINT VM, RHEL), Windows Server (for Active Directory)
 
 > **Opsec note:** All configs here are sanitized. Real IPs, hostnames, and credentials are redacted or replaced with placeholders. Values in `<angle brackets>` are examples to replace locally.
 
@@ -26,7 +26,7 @@ A Type-1 (bare-metal) hypervisor on dedicated hardware, hosting isolated Linux V
 
 **Objective:** Install a Type-1 hypervisor to host isolated Linux VMs/containers and reach the server from my main computer via its web UI.
 
-**What it does now:** Runs VMs for OSINT practice (e.g. Tracelabs OSINT VM), hosts the lab's Wazuh SIEM on an Ubuntu machine, and provides disposable, snapshot-protected environments for security and networking testing.
+**What it does now:** Runs VMs for OSINT practice (e.g. Tracelabs OSINT VM), hosts the lab's Wazuh SIEM on my Parrot OS machine, and provides disposable, snapshot-protected environments for security and networking testing.
 
 **Security relevance:** Disposable environments and snapshot-based recovery mean I can detonate, break, and reset VMs safely without risking my host or network — the same pattern used for malware analysis and safe tooling evaluation.
 
