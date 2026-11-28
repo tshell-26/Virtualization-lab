@@ -55,7 +55,7 @@ flowchart LR
     subgraph PVE["Proxmox VE"]
         W11[Windows 11 Pro VM]
         PK[Kali VM]
-        UC[Ubuntu 26.04 container(s)]
+        UC[Ubuntu 26.04 containers]
     end
 ```
 
