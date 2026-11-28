@@ -40,7 +40,7 @@ A Type-1 (bare-metal) hypervisor on dedicated hardware, hosting isolated Linux V
                      ┌─────────────────────────────┼─────────────────────────┐
                      │                             │                         │
                Ubuntu VM                        Kali VM              Windows Server VM
-             (Wazuh SIEM)                    (security tooling)      (Active Directory)
+                (OSINT)                   (security tooling)         (Active Directory)
 
  Main Windows 11 workstation ──HTTPS :8006──> https://<PROXMOX_IP>:8006  (web management UI)
 ```
@@ -48,8 +48,8 @@ A Type-1 (bare-metal) hypervisor on dedicated hardware, hosting isolated Linux V
 ```mermaid
 flowchart LR
     WS[Windows 11 Workstation] -->|HTTPS :8006| PVE[Proxmox VE Host]
-    PVE --> U[Ubuntu VM - Wazuh SIEM]
-    PVE --> K[Kali / Parrot VM]
+    PVE --> U[Ubuntu VM - OSINT]
+    PVE --> K[Kali VM]
     PVE --> WSV[Windows Server VM - AD DS]
 ```
 
