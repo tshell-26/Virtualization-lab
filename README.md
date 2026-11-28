@@ -65,7 +65,7 @@ flowchart LR
 |---|---|---|
 | VirtualBox | VMs | RHEL, Kali, TraceLabs OSINT VM, Ubuntu, CSI Linux, Windows Server 2022 (AD DS) |
 | Proxmox VE | VMs | Windows 11 Pro, Kali |
-| Proxmox VE | Containers | Ubuntu 26.04 (one or more) |
+| Proxmox VE | Containers | Ubuntu 26.04 |
 
 | Item | Lab value |
 |---|---|
