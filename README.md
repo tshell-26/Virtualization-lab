@@ -97,7 +97,7 @@ apt update && apt -y dist-upgrade
 ```
 5. **Increase Storage** —  Within the Datacenter tab of the ProxMox VE, remove the local-lvm storage disk by entering the console and running the [Increase-storage.sh](Increase-Storage.sh) file.
 
-6. ***Hardware Protection** — Edit 2 files within ProxMox to protect the screen of the laptop running the server. Both of the files are [ProxMox-logind.conf](ProxMox-ligind.conf) located at /etc/systemd/login.conf, and the [grub file](grub.conf) at /etc/default/grub within the VE console  
+6. ***Hardware Protection** — Edit 2 files within ProxMox to protect the screen of the laptop running the server. Both of the files are [ProxMox-logind.conf](ProxMox-ligind.conf) located at /etc/systemd/logind.conf, and the [grub file](grub.conf) at /etc/default/grub within the VE console  
    
 7. **Upload ISOs** — `Datacenter → <node> → local → ISO Images → Upload` (or download by URL) for each distro.
 
